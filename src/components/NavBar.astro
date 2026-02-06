@@ -1,0 +1,36 @@
+---
+const links = [
+    { href: "/actress", label: "Actress" },
+    { href: "/singer", label: "Singer" },
+    { href: "/gamer", label: "Gamer" },
+    { href: "/reels", label: "Reels" },
+    { href: "/schedule", label: "Schedule" },
+];
+---
+
+<nav
+    class="fixed top-0 left-0 w-full z-50 red-rose-group font-transition-colors duration-500 backdrop-blur-md bg-black/30 border-b border-white/5"
+>
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+        <a
+            href="/"
+            class="text-white/90 text-3xl font-bold tracking-wider uppercase"
+            >Bonnie Gordon</a
+        >
+
+        <ul class="flex gap-8">
+            {
+                links.map((link) => (
+                    <li>
+                        <a
+                            href={link.href}
+                            class="text-white/80 hover:text-white transition-colors uppercase text-sm tracking-widest"
+                        >
+                            {link.label}
+                        </a>
+                    </li>
+                ))
+            }
+        </ul>
+    </div>
+</nav>
