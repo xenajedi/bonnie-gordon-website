@@ -1,0 +1,26 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeroGamer from "../components/HeroGamer.astro";
+import Tabletop from "../components/Tabletop.astro";
+import Fans from "../components/Fans.astro";
+import Schedule from "../components/Schedule.astro";
+---
+
+<Layout>
+    <main class="bg-slate-950 min-h-screen text-white">
+        <div class="theme-gamer relative">
+            <!-- Blue Theme Accent -->
+            <div
+                class="fixed inset-0 pointer-events-none z-0 bg-gamer-blue/5 mix-blend-overlay"
+            >
+            </div>
+
+            <div class="relative z-10 flex flex-col gap-0">
+                <HeroGamer />
+                <Tabletop />
+                <Fans />
+                <Schedule />
+            </div>
+        </div>
+    </main>
+</Layout>

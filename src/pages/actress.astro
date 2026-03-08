@@ -1,0 +1,26 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeroActress from "../components/HeroActress.astro";
+import VoiceOver from "../components/VoiceOver.astro";
+import Screen from "../components/Screen.astro";
+import Stage from "../components/Stage.astro";
+---
+
+<Layout>
+    <main class="bg-slate-950 min-h-screen text-white">
+        <div class="theme-actress relative">
+            <!-- Red Theme Accent -->
+            <div
+                class="fixed inset-0 pointer-events-none z-0 bg-actress-red/5 mix-blend-overlay"
+            >
+            </div>
+
+            <div class="relative z-10 flex flex-col gap-0">
+                <HeroActress />
+                <VoiceOver />
+                <Screen />
+                <Stage />
+            </div>
+        </div>
+    </main>
+</Layout>

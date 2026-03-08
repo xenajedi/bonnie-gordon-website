@@ -1,22 +1,27 @@
 ---
+import { Image } from "astro:assets";
+import logo from "../assets/images/bonnie-gordon-logo-dk.png";
+
 const links = [
-    { href: "/actress", label: "Actress" },
-    { href: "/singer", label: "Singer" },
-    { href: "/gamer", label: "Gamer" },
-    { href: "/reels", label: "Reels" },
-    { href: "/schedule", label: "Schedule" },
+    { href: "/actress", label: "Acting/VO Reels" },
+    { href: "/singer", label: "Music" },
+    { href: "/gamer", label: "Fan Central" },
+    { href: "/appearances", label: "Appearance Schedule" },
 ];
 ---
 
 <nav
-    class="fixed top-0 left-0 w-full z-50 red-rose-group font-transition-colors duration-500 backdrop-blur-md bg-black/30 border-b border-white/5"
+    class="fixed top-0 left-0 w-full z-50 h-20 red-rose-group font-transition-colors duration-500 backdrop-blur-md bg-black/30 border-b border-white/5"
 >
-    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+    <div
+        class="max-w-7xl mx-auto px-4 h-full flex justify-between items-center"
+    >
         <a
             href="/"
-            class="text-white/90 text-3xl font-bold tracking-wider uppercase"
-            >Bonnie Gordon</a
+            class="text-white/90 text-3xl font-bold tracking-wider uppercase flex items-center gap-3"
         >
+            Bonnie Gordon
+        </a>
 
         <ul class="flex gap-8">
             {
@@ -34,3 +39,18 @@ const links = [
         </ul>
     </div>
 </nav>
+
+<style>
+    @keyframes spin-ccw {
+        from {
+            transform: rotate(360deg);
+        }
+        to {
+            transform: rotate(0deg);
+        }
+    }
+
+    .logo-spin {
+        animation: spin-ccw 20s linear infinite;
+    }
+</style>

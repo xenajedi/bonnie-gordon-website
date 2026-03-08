@@ -1,0 +1,154 @@
+---
+import NebulaBackground from "./NebulaBackground.astro";
+
+// Placeholder data - replace with your actual image paths
+const cards = [
+    {
+        role: "Actress",
+        color: "red",
+        img: "/src/assets/images/b-act-ext.png",
+        position: "object-left-top",
+        description: "Voiceover - Stage - Screen",
+        descAlign: "right-8 text-right items-end",
+    },
+    {
+        role: "Singer",
+        color: "gold",
+        img: "/src/assets/images/b-sing-ext.png",
+        position: "object-top",
+        description: "Jazz - Musical Theatre - Pop/Comedy",
+        descAlign: "left-8 text-left items-start",
+    },
+    {
+        role: "Gamer",
+        color: "blue",
+        img: "/src/assets/images/b-game-ext.png",
+        position: "object-right-top",
+        description: "TTRPG - Video Games - Conventions",
+        descAlign: "left-8 text-left items-start",
+    },
+];
+---
+
+<div
+    class="relative w-full h-[calc(100vh-80px)] mt-[80px] flex flex-col md:flex-row overflow-hidden"
+>
+    <NebulaBackground />
+
+    <div class="z-10 w-full flex flex-col md:flex-row h-full">
+        {
+            cards.map((card) => (
+                <div
+                    class="hero-card relative flex-1 hover:flex-[3] group cursor-pointer overflow-hidden transition-all duration-700 ease-[cubic-bezier(0.25,0.1,0.25,1)]"
+                    data-color={card.color}
+                    onclick={`window.location.href = '/${card.role.toLowerCase()}'`}
+                >
+                    <img
+                        src={card.img}
+                        alt={card.role}
+                        class={`absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${card.position}`}
+                    />
+
+                    <div
+                        class={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500`}
+                    />
+
+                    {/* Title stays bottom-left */}
+                    <div class="absolute bottom-0 left-0 w-full p-8 flex flex-col justify-end transform transition-all duration-500 z-20 pointer-events-none">
+                        <h2 class="text-4xl font-bold text-white tracking-widest uppercase opacity-90 group-hover:scale-110 origin-bottom-left transition-transform duration-500 red-rose-group">
+                            {card.role}
+                        </h2>
+                    </div>
+
+                    {/* Description moves to open space */}
+                    <div
+                        class={`absolute top-1/2 -translate-y-1/2 flex flex-col justify-center w-full px-8 pointer-events-none ${card.descAlign}`}
+                    >
+                        <p class="text-white/90 text-2xl font-bold tracking-wide mt-4 max-w-md opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 delay-100 red-rose-group">
+                            {card.description}
+                        </p>
+                    </div>
+                </div>
+            ))
+        }
+    </div>
+</div>
+
+<script>
+    import { gsap } from "gsap";
+
+    const cards = document.querySelectorAll(".hero-card");
+
+    // Select the background blobs by ID
+    const redBlob = document.querySelector("#nebula-red");
+    const goldBlob = document.querySelector("#nebula-gold");
+    const blueBlob = document.querySelector("#nebula-blue");
+
+    // Timeline for breathing animation
+    const breathingTl = gsap.timeline({ repeat: -1, yoyo: true });
+    breathingTl.to([redBlob, goldBlob, blueBlob], {
+        scale: 1.1,
+        opacity: "+=0.1",
+        duration: 4,
+        ease: "sine.inOut",
+        stagger: 1,
+    });
+
+    // Helper to dim all blobs
+    const dimAll = () => {
+        breathingTl.pause();
+        gsap.to([redBlob, goldBlob, blueBlob], {
+            opacity: 0,
+            scale: 0.8,
+            duration: 0.5,
+            overwrite: "auto",
+        });
+    };
+
+    // Helper to reset to neutral state
+    const resetAll = () => {
+        gsap.to([redBlob, blueBlob], { opacity: 0.3, scale: 1, duration: 0.8 });
+        gsap.to(goldBlob, {
+            opacity: 0.2,
+            scale: 1,
+            duration: 0.8,
+            onComplete: () => {
+                breathingTl.resume();
+            },
+        });
+    };
+
+    cards.forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+            const color = card.getAttribute("data-color");
+            dimAll();
+
+            if (color === "red") {
+                gsap.to(redBlob, {
+                    opacity: 0.8,
+                    scale: 1.5,
+                    duration: 0.8,
+                    ease: "power2.out",
+                });
+            } else if (color === "gold") {
+                gsap.to(goldBlob, {
+                    opacity: 0.7,
+                    scale: 1.5,
+                    duration: 0.8,
+                    ease: "power2.out",
+                });
+            } else if (color === "blue") {
+                gsap.to(blueBlob, {
+                    opacity: 0.8,
+                    scale: 1.5,
+                    duration: 0.8,
+                    ease: "power2.out",
+                });
+            }
+        });
+
+        card.addEventListener("mouseleave", () => {
+            resetAll();
+        });
+    });
+</script>

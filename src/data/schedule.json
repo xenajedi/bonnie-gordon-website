@@ -1,0 +1,65 @@
+[
+  {
+    "id": "46048-26",
+    "title": "Keycon",
+    "date": "2026-05-15",
+    "endDate": "2026-05-17",
+    "location": "Winnipeg, MB, Canada",
+    "description": "",
+    "link": "https://keycon.org/42/"
+  },
+  {
+    "id": "46079-26",
+    "title": "Radiant Rose Garden",
+    "date": "2026-06-06",
+    "endDate": "2026-06-06",
+    "location": "Boston, MA",
+    "description": "",
+    "link": "https://radiantrosegala.com/"
+  },
+  {
+    "id": "46107-26",
+    "title": "Trek Long Island",
+    "date": "2026-06-12",
+    "endDate": "2026-06-14",
+    "location": "Hauppauge, NY",
+    "description": "",
+    "link": "https://treklongisland.com/"
+  },
+  {
+    "id": "46138-26",
+    "title": "Station Unity Con",
+    "date": "2026-06-19",
+    "endDate": "2026-06-21",
+    "location": "Mclean, VA",
+    "description": "",
+    "link": "https://www.station-unity.org/"
+  },
+  {
+    "id": "46168-26",
+    "title": "TrekFest",
+    "date": "2026-06-25",
+    "endDate": "2026-06-27",
+    "location": "Riverside, IA",
+    "description": "",
+    "link": "https://trekfest.org/"
+  },
+  {
+    "id": "46199-26",
+    "title": "Shore Leave",
+    "date": "2026-07-10",
+    "endDate": "2026-07-12",
+    "location": "Lancaster, PA",
+    "description": "",
+    "link": "https://www.shore-leave.com/"
+  },
+  {
+    "id": "46229-26",
+    "title": "Star Trek Las Vegas",
+    "date": "2026-08-05",
+    "endDate": "2026-08-09",
+    "location": "Las Vegas, NV",
+    "description": "",
+    "link": "https://creationent.com/events/stlv-26/"
+  }
+]

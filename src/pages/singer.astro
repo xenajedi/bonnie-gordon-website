@@ -1,0 +1,26 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeroSinger from "../components/HeroSinger.astro";
+import ConArtist from "../components/ConArtist.astro";
+import LibraryBards from "../components/LibraryBards.astro";
+import LiveShows from "../components/LiveShows.astro";
+---
+
+<Layout>
+    <main class="bg-slate-950 min-h-screen text-white">
+        <div class="theme-singer relative">
+            <!-- Gold Theme Accent -->
+            <div
+                class="fixed inset-0 pointer-events-none z-0 bg-singer-gold/5 mix-blend-overlay"
+            >
+            </div>
+
+            <div class="relative z-10 flex flex-col gap-0">
+                <HeroSinger />
+                <ConArtist />
+                <LibraryBards />
+                <LiveShows />
+            </div>
+        </div>
+    </main>
+</Layout>
