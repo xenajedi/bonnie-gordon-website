@@ -1,7 +1,8 @@
 {
   "conventionName": "TrekFest",
   "dates": "June 25-27, 2026",
-  "logo": null,
+  "logo": "/images/conventions/trekfest/logo.webp",
   "cancellationNotice": false,
-  "statusLog": "Location: Riverside, IA\nLink: https://trekfest.org/"
+  "location": "Riverside, Iowa",
+  "websiteLink": "https://trekfest.org/"
 }

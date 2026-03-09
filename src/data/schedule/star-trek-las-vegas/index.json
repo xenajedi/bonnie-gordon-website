@@ -1,7 +1,8 @@
 {
   "conventionName": "Star Trek Las Vegas",
   "dates": "August 5-9, 2026",
-  "logo": null,
+  "logo": "/images/conventions/star-trek-las-vegas/logo.jpg",
   "cancellationNotice": false,
-  "statusLog": "Location: Las Vegas, NV\nLink: https://creationent.com/events/stlv-26/"
+  "location": "Las Vegas, Nevada",
+  "websiteLink": "https://creationent.com/events/stlv-26/"
 }

@@ -1,7 +1,8 @@
 {
   "conventionName": "Shore Leave",
   "dates": "July 10-12, 2026",
-  "logo": null,
+  "logo": "/images/conventions/shore-leave/logo.webp",
   "cancellationNotice": false,
-  "statusLog": "Location: Lancaster, PA\nLink: https://www.shore-leave.com/"
+  "location": "Lancaster, Pennsylvania",
+  "websiteLink": "https://www.shore-leave.com/"
 }

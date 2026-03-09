@@ -1,7 +1,8 @@
 {
   "conventionName": "Keycon",
   "dates": "May 15-17, 2026",
-  "logo": null,
+  "logo": "/images/conventions/keycon/logo.png",
   "cancellationNotice": false,
-  "statusLog": "Location: Winnipeg, MB, Canada\nLink: https://keycon.org/42/"
+  "location": "Winnipeg, Manitoba, Canada",
+  "websiteLink": "https://keycon.org/42/"
 }

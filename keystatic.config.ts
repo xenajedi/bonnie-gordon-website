@@ -41,10 +41,13 @@ export default config({
           description: 'Check this box if the appearance is cancelled',
           defaultValue: false
         }),
-        statusLog: fields.text({ 
-          label: 'Status Log (Upcoming Missions)',
-          multiline: true,
-          description: 'General status updates, mission debriefs, or ticket links.'
+        location: fields.text({ 
+          label: 'Location',
+          description: 'e.g., San Diego Convention Center, CA'
+        }),
+        websiteLink: fields.url({
+          label: 'Website Link',
+          description: 'Link to convention or tickets'
         })
       }
     })
